@@ -779,11 +779,11 @@ terraform apply
 Resultado:
 
 ```bash
-italo-lemos@ENCSABCAMLT0401:~/Documents/aula_iac/atividade-01$ terraform apply
+$:~/Documents/aula_iac/atividade-01$ terraform apply
 var.meu_ip_cidr
   CIDR do seu IP publico, no formato IP/32, autorizado a acessar a porta 22. Descubra com: curl -s https://checkip.amazonaws.com
 
-  Enter a value: 179.48.15.40/32
+  Enter a value: <meu-ip>/32
 
 module.servidor_web.data.aws_ami.amazon_linux_2023: Reading...
 module.servidor_web.data.aws_ami.amazon_linux_2023: Read complete after 2s [id=ami-0260fb21be1fd50db]
